@@ -10,6 +10,6 @@ Until now, all the actions are local and do not modify the main code. To get you
 
 Wikidata is like a database for wikipedia, containing tagged information from the pages. You can use the built-in query function to gather the information you need and as far as I understood, there is also an option to use this data in any application through API. I will proceed with testing the query system. The system uses SPARQL as a query language. 
 
-I will try to get information about earthquakes in turkey as it is a very relevant topic and try to sort them in different ways.
+I will try to get information about earthquakes in Turkey as it is a very relevant topic and try to sort them in different ways.
 
-Upon testing the query system of Wikidata I managed to get a timeline and map view of major earthquakes that happened in turkey with their coordinates, date and magnitude, where aplicable. This database seems to be  very promising and easy to use. You can access the following link to see the results: https://w.wiki/9CQ.
+Upon testing the query system of Wikidata I managed to get a timeline and map view of major earthquakes that happened in Turkey with their coordinates, date and magnitude, where aplicable. This database seems to be  very promising and easy to use. You can access the following link to see the results: https://w.wiki/9CQ.
