@@ -13,27 +13,20 @@ Wikidata is like a database for wikipedia, containing tagged information from th
 I will try to get information about earthquakes in Turkey as it is a very relevant topic and try to sort them in different ways.
 
 Upon testing the query system of Wikidata I managed to get a timeline and map view of major earthquakes that happened in Turkey with their coordinates, date and magnitude, where aplicable. This database seems to be  very promising and easy to use. You can access the following link to see the results: https://w.wiki/9CQ.
+```SQL
 SELECT ?quakeLabel ?coordinates ?date ?magnitude
-
-
-'''
-
 Where {
-  
   ?quake wdt:P31 wd:Q7944 .
   ?quake wdt:P17 wd:Q43 .
   ?quake wdt:P625 ?coordinates . 
   ?quake wdt:P585 ?date .
-  
   OPTIONAL {
-    
-  ?quake wdt:P2527 ?magnitude .
+      ?quake wdt:P2527 ?magnitude .
     }
   
-  SERVICE wikibase:label {
-    
+  SERVICE wikibase:label {    
     bd:serviceParam wikibase:language "en" .
   }
 
 }
-'''
+```
