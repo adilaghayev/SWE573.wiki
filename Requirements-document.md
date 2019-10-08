@@ -4,7 +4,7 @@ This is a Requirements Specification document for a new Community Sharing and Re
 # 2. Functional Requirements
 ## 2.1 High Priority
 1. The system shall allow users to register with their username and password and obtain a unique user ID.
-2. The system shall let the user post and link a objects in his writing.
+2. The system shall let the user post and link objects in his writing.
 3. The system shall identify the objects of posts and link them with the database by either adding them or connecting them to the existing entries. This will be achieved by adding tags to database entries and looking for these tags in posts.
 4. The system shall generate a recommendation list unique to every user by using their history of posts and views.
 ## 2.2 Medium Priority
