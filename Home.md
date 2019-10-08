@@ -1,5 +1,5 @@
 Welcome to the SWE573 wiki!
-This is a placeholder for documenting my research until better solution is found.
+This wiki will contain the documentation of the work done in SWE573 course.
 
 [[Research|https://github.com/adilaghayev/SWE573/wiki/Research]]
 
