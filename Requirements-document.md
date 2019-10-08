@@ -25,7 +25,7 @@ This is a Requirements Specification document for a new Community Sharing and Re
 - The interface should be user-friendly.
 ## 3.3 Performance
 - The system should be capable to support two times as many as its current daily users and traffic.
-- The average time to post or view an entry should not exceed 10 seconds over on 2G networks (EDGE/EDGE+).
+- The average time to post or view an entry should not exceed 10 seconds on 2G networks (EDGE/EDGE+).
 ## 3.4 Security
 - The security standards should be kept relevant and users should be encouraged to strengthen their security if the need be.
 ## 3.5 Supportability
