@@ -31,3 +31,5 @@ This is a Requirements Specification document for a new Community Sharing and Re
 ## 3.5 Supportability
 - The system should be fairly easy to maintain and be improved by developers working on the system currently and the ones working on it in the future.
 - The system should available on all relevant platforms such as the range of internet browsers, operating systems and mobile devices. To quantify, no less than 95% of current world internet users should be able to access the system.
+# 4 Mock-up graphics
+## 4.1 Home Page
