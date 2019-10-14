@@ -33,3 +33,8 @@ This is a Requirements Specification document for a new Community Sharing and Re
 - The system should available on all relevant platforms such as the range of internet browsers, operating systems and mobile devices. To quantify, no less than 95% of current world internet users should be able to access the system.
 # 4 Mock-up graphics
 ## 4.1 Home Page
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/HomePage.jpg]]
+## 4.2 Moderator New Community Post
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/ModeratorNewComunityPost.vsdx]]
+## 4.3 New User Post
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/UserNewPost.jpg]]
