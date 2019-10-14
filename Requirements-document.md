@@ -35,6 +35,6 @@ This is a Requirements Specification document for a new Community Sharing and Re
 ## 4.1 Home Page
 [[https://github.com/adilaghayev/SWE573/blob/master/Models/HomePage.jpg]]
 ## 4.2 Moderator New Community Post
-[[https://github.com/adilaghayev/SWE573/blob/master/Models/ModeratorNewComunityPost.vsdx]]
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/ModeratorNewComPost.jpg]]
 ## 4.3 New User Post
 [[https://github.com/adilaghayev/SWE573/blob/master/Models/UserNewPost.jpg]]
