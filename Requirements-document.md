@@ -38,3 +38,6 @@ This is a Requirements Specification document for a new Community Sharing and Re
 [[https://github.com/adilaghayev/SWE573/blob/master/Models/ModeratorNewComPost.jpg]]
 ## 4.3 New User Post
 [[https://github.com/adilaghayev/SWE573/blob/master/Models/UserNewPost.jpg]]
+# 5 UML Sequence Diagrams
+## 5.1 Registration diagram
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/UMLSequenceReg.jpg]]
