@@ -42,4 +42,4 @@ This is a Requirements Specification document for a new Community Sharing and Re
 ## 5.1 Registration diagram
 [[https://github.com/adilaghayev/SWE573/blob/master/Models/UMLSequenceReg.jpg]]
 # 6 UML Class Diagram
-[[https://github.com/adilaghayev/SWE573/blob/master/Models/classdiagram.jpg]]
+[[https://github.com/adilaghayev/SWE573/blob/master/Models/ClassDiagram.jpg]]
