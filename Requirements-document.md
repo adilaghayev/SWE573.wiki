@@ -4,17 +4,19 @@ This is a Requirements Specification document for a new Community Sharing and Re
 # 2. Functional Requirements
 ## 2.1 High Priority
 1. The system shall allow users to register with their username and password and obtain a unique user ID.
-2. The system shall let the user post and link objects in his writing.
-3. The system shall identify the objects of posts and link them with the database by either adding them or connecting them to the existing entries. This will be achieved by adding tags to database entries and looking for these tags in posts.
-4. The system shall generate a recommendation list unique to every user by using their history of posts and views.
+2. The system shall let the user create communities.
+3. The system shall let the user create generic posts that have a title, contents, date created and an optional photo via a URL field.
+4. The system shall let the user to create custom post types that will have custom data fields. The user should be able to add as many fields as he wishes and they can be of any type such as integer, string, location, video material, etc.
+5. The system should have an advanced search function that will be able to search for specific datatypes and its values, sort them by preference and limit them to communities.
+6. The system should have semantic tags.
+7. The system should have WikiData tags with a dropdown list in order to choose the correct object with the appropriate description.
 ## 2.2 Medium Priority
-1. The system shall automatically identify the current trends in discussions and posts on the platform.
-2. The system shall automatically add entries to the database upon new object appearance in the posts and record its specifications.
-3. The system shall organize the database autonomously by objects and sub-objects for easy of searching and parsing information.
-4. The system shall monitor users' credibility and assign quantitative specification to monitor what gets stored in the database and what to discard.
+1. The system shall automatically identify the current trends in discussions and posts on the platform and display them in a sidebar for easy access.
+2. The system database shall be set up in an efficient way to handle big data.
+3. The system shall monitor users' credibility and assign quantitative specification.
 ## 2.3 Low Priority
-1. the system shall have two step verification on login for additional security measures.
-2. The system shall be able to link users' other accounts such as: Reddit, Google, Facebook, etc. to collect relevant data and to create a more accurate user profile and a recommendation list.
+1. The system shall have two step verification on login for additional security measures.
+2. The system shall be able to link users' other accounts such as Reddit, Google, Facebook, etc. to collect relevant data and to create a more accurate user profile and a recommendation list.
 3. The system shall be able to accurately translate database entries to make it available in as many languages as possible. This might be achieved by using WikiData as its entries are usually multilingual.
 # 3. Non-Functional ReQuirements
 ## 3.1 Reliability
